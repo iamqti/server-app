@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Список дел</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Список дел</h1>
+
+    <section class="panel">
+      <label>
+        Токен доступа
+        <input id="token-input" type="text" placeholder="вставь Bearer токен" />
+      </label>
+      <button id="save-token">Сохранить токен</button>
+      <p id="author-info" class="author-info"></p>
+    </section>
+
+    <section class="panel">
+      <label>
+        runId
+        <input id="run-id" type="text" value="default" />
+      </label>
+      <button id="load-tasks">Показать дела</button>
+    </section>
+
+    <section class="panel add-task">
+      <input id="new-title" type="text" placeholder="Новое дело" />
+      <button id="add-task">Добавить</button>
+    </section>
+
+    <p id="error-box" class="error"></p>
+
+    <ul id="task-list" class="task-list"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
